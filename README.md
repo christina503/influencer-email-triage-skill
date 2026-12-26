@@ -44,4 +44,6 @@ Core rule: **review only records decisions; batch execution is when replies, lab
 
 ## License
 
-Use and adapt as needed for your own operations. Do not commit real brand credentials, inbox addresses, or personal data into this repository.
+This project is licensed under the MIT License. See [LICENSE](./LICENSE) for details.
+
+Do not commit real brand credentials, inbox addresses, or personal data into this repository.
